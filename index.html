@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blooming Petals - Flower Shop</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    font-style:italic;
+    font-weight: 200;
+}
+
+body {
+    background: #fff5f9;
+    color: #333;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:12px 30px ;
+    background: #ffc0cb;
+ 
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 600;
+    color: #e0599d;
+    cursor: pointer;
+    border: 2px solid pink;
+    border-radius: 15px;
+}
+
+nav a {
+    margin-left: 30px;
+    text-decoration: none;
+    color: #d63384;
+    font-weight: 500;
+    transition: 1s;
+}
+
+nav a:hover {
+    color: #850549;
+}
+
+ 
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #ffd6e7, #ffc0cb);
+}
+
+.hero-text {
+    max-width: 500px;
+    padding: 20px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #d63384;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero img {
+    width: 320px;
+    max-width: 90%;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.btn {
+    padding: 12px 26px;
+    border-radius: 30px;
+    background: #ff69b4;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 1s;
+}
+
+.btn:hover {
+    background: #ff1493;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin: 50px 0 20px;
+    color: #d63384;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    padding: 20px 40px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 15px;
+    text-align: center;
+}
+
+.card-body h3 {
+    color: #d63384;
+    margin-bottom: 8px;
+}
+
+.price {
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 40px;
+    background: #ffe4ec;
+    text-align: center;
+}
+
+.feature-box {
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.feature-box h3 {
+    color: #d63384;
+    margin-bottom: 10px;
+}
+
+
+.contact {
+    padding: 40px;
+    text-align: center;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    max-width: 420px;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ffc0cb;
+}
+
+
+footer {
+    text-align: center;
+    padding: 18px;
+    background: #ffc0cb;
+    color: #d63384;
+    margin-top: 30px;
+}
+
+</style>
+
+</head>
+
+<body>
+<header>
+<div class="logo" border="2px black"> Blooming Petals</div>
+<nav>
+<a href="#">Home</a>
+<a href="#products">Shop</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Fresh Flowers Delivered With Love</h1>
+<p>Make every moment special with beautiful flowers!</p>
+<button class="btn">Shop Now</button>
+</div>
+
+<img src="https://plus.unsplash.com/premium_photo-1676475964992-6404b8db0b53?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width="160px" height="400px"alt="Flowers">
+</section>
+
+<h2 class="section-title" id="products">Popular Flowers</h2>
+
+<section class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1508808703020-ef18109db02f?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" >
+<div class="card-body">
+<h3>Ranunculus</h3>
+<p class="price">₹399</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606041008023-472dfb5e530f?q=80&w=688&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D">
+<div class="card-body">
+<h3>Daisy</h3>
+<p class="price">₹399</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1444021465936-c6ca81d39b84?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NzB8fGZsb3dlcnN8ZW58MHx8MHx8fDA%3D">
+<div class="card-body">
+<h3>Dahlia</h3>
+<p class="price">₹599</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1562690868-60bbe7293e94?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTAwfHxmbG93ZXJzfGVufDB8fDB8fHww">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹499</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1587316830148-c9b01df2da38?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTE0fHxmbG93ZXJzfGVufDB8fDB8fHww">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹299</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1695556557825-97adbe470fd6?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTYzfHxmbG93ZXJzfGVufDB8fDB8fHww">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹399</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500508484808-e6eaa5fd820d?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzMxfHxmbG93ZXJzfGVufDB8fDB8fHww">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹499</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1607194467295-8ca6d873e5fb?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzUwfHxmbG93ZXJzfGVufDB8fDB8fHww">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹499</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://plus.unsplash.com/premium_photo-1677560517139-1836389bf843?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDkzfHxmbG93ZXJzfGVufDB8fDB8fHww">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹499</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1534237649404-2cc344128fdb?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTI3fHxmbG93ZXJzfGVufDB8fDB8fHww">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹499</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://plus.unsplash.com/premium_photo-1675712535056-fc6fa6aee8ec?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjUzfHxmbG93ZXJzfGVufDB8fDB8fHww">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹499</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://plus.unsplash.com/premium_photo-1679177888973-99ec8477308f?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nzk3fHxmbG93ZXJzfGVufDB8fDB8fHww">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹399</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://plus.unsplash.com/premium_photo-1677170014257-16e491ea6516?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDl8fGZsb3dlcnxlbnwwfHwwfHx8MA%3D%3D">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹399</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1619650277752-9b853abf815b?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NzJ8fGZsb3dlcnxlbnwwfHwwfHx8MA%3D%3D">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹399</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512995738062-2d4ab94caf74?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTA3fHxmbG93ZXJ8ZW58MHx8MHx8fDA%3D">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹599</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjd8fGZsb3dlcnxlbnwwfHwwfHx8MA%3D%3D">
+<div class="card-body">
+<h3>Red Rose</h3>
+<p class="price">₹599</p>
+<button class="btn">Add to Bucket</button>
+</div>
+</div>
+
+</section>
+
+<section class="features">
+<div class="feature-box">
+<h3>Fastest Delivery</h3>
+<p>Same day delivery available.</p>
+</div>
+
+<div class="feature-box">
+<h3>🌸 Fresh Flowers</h3>
+<p>Always fresh and beautiful.</p>
+</div>
+
+<div class="feature-box">
+<h3>💝 Best Gifts Ever</h3>
+<p>Perfect for every occasion.</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="section-title">Contact Us</h2>
+<input type="text" placeholder="Your Name">
+<br>
+<input type="email" placeholder="Your Email">
+<br>
+<textarea type="message" rows="3" placeholder="Your Message" ></textarea>
+<br>
+<button class="btn">Send Message</button>
+</section>
+
+<footer>
+© 2026 Blooming Petals Flower Shop
+</footer>
+
+</body>
+</html>
